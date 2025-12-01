@@ -1,0 +1,2 @@
+# repositorio-de-hele-RoboHelen-Adventures-Mis-primeros-pasos-en-rob-tica-
+¡Hola! Soy Helen, tengo 15 años y este es mi espacio de exploración robótica.  Aquí documentaré mis proyectos, experimentos y aprendizajes en el fascinante  mundo de los robots. Desde circuitos simples hasta programación básica,  ¡cada línea de código es una nueva aventura!Objetivo: Aprender, crear y compartir mi journey tecnológico.
